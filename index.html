@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toppower | Plumbing, Appliance Repairs &amp; Handyman in Golders Green</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Washing machine, dishwasher, fridge freezer and oven repairs, plus plumbing, electrical and handyman jobs in Golders Green. More than 30 years of experience. 4.9/5 on MyBuilder.">
+<!-- Preview design made for Toppower. Reviews quoted from their public MyBuilder profile (mybuilder.com/profile/toppower). Phone, email and photos to be added by the owner. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #1F3A32;
+    --green-2: #2C5246;
+    --copper: #B8652F;
+    --copper-lt: #E9B48C;
+    --cream: #FBF7F0;
+    --ink: #1E2421;
+    --grey: #66706B;
+    --rule: #E3D9CA;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Work Sans", Arial, sans-serif; color: var(--ink); background: var(--cream); line-height: 1.6; font-size: 17px; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 28px; }
+  .serif { font-family: "Fraunces", Georgia, serif; }
+
+  /* Header */
+  header { border-bottom: 1px solid var(--rule); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .badge { width: 46px; height: 46px; border-radius: 50%; border: 2px solid var(--copper); display: grid; place-items: center;
+           font-family: "Fraunces", serif; font-weight: 700; font-size: 18px; color: var(--copper); }
+  .brand b { display: block; font-family: "Fraunces", serif; font-weight: 600; font-size: 23px; color: var(--green); line-height: 1.1; }
+  .brand span { font-size: 13px; color: var(--grey); letter-spacing: .3px; }
+  nav { display: flex; gap: 32px; font-size: 15px; font-weight: 500; color: var(--grey); }
+  nav a:hover { color: var(--green); }
+  .hcall { text-align: right; }
+  .hcall small { display: block; font-size: 12px; color: var(--grey); text-transform: uppercase; letter-spacing: 1.2px; }
+  .hcall b { font-family: "Fraunces", serif; font-weight: 600; font-size: 22px; color: var(--green); }
+
+  /* Hero */
+  .hero { padding: 64px 0 56px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
+  .eyebrow { display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--copper); }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; background: var(--copper); }
+  h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 64px; line-height: 1.04; letter-spacing: -1.2px; color: var(--green); margin: 18px 0 22px; }
+  h1 em { font-style: italic; font-weight: 500; color: var(--copper); }
+  .intro { font-size: 19px; color: #3D4642; max-width: 540px; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: 32px; }
+  .call { display: inline-flex; align-items: center; gap: 12px; background: var(--green); color: #fff; padding: 16px 26px; border-radius: 999px;
+          font-weight: 600; font-size: 17px; }
+  .call:hover { background: var(--green-2); }
+  .call b { font-family: "Fraunces", serif; font-weight: 600; font-size: 20px; letter-spacing: .3px; }
+  .alt { font-weight: 600; color: var(--green); border-bottom: 1.5px solid var(--copper); padding-bottom: 1px; }
+  .facts { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0; margin-top: 40px; border-top: 1px solid var(--rule); }
+  .facts div { padding: 16px 28px 0 0; margin-right: 28px; border-right: 1px solid var(--rule); }
+  .facts div:last-child { border-right: 0; }
+  .facts b { display: block; font-family: "Fraunces", serif; font-weight: 600; font-size: 28px; color: var(--green); line-height: 1.1; }
+  .facts span { font-size: 14px; color: var(--grey); }
+
+  /* Right: owner card with photo slot + quote form */
+  .panel { background: #fff; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+  .owner { display: flex; gap: 16px; align-items: center; padding: 20px 22px; background: var(--green); color: #fff; }
+  .face { width: 64px; height: 64px; border-radius: 50%; flex: none; background: var(--copper-lt); color: var(--green);
+          display: grid; place-items: center; font-family: "Fraunces", serif; font-weight: 700; font-size: 24px; border: 3px solid #fff; }
+  .owner p { font-size: 15px; line-height: 1.4; color: #D8E3DE; }
+  .owner p b { color: #fff; font-weight: 600; }
+  form { padding: 22px; }
+  form h2 { font-family: "Fraunces", serif; font-weight: 600; font-size: 24px; color: var(--green); margin-bottom: 14px; }
+  label { display: block; font-size: 13px; font-weight: 600; color: var(--grey); margin-bottom: 5px; }
+  input, select { width: 100%; height: 48px; border: 1px solid var(--rule); border-radius: 6px; background: var(--cream); padding: 0 14px;
+                  font: inherit; font-size: 16px; color: var(--ink); margin-bottom: 14px; }
+  input:focus, select:focus { outline: none; border-color: var(--copper); background: #fff; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .send { width: 100%; height: 52px; border: 0; border-radius: 6px; background: var(--copper); color: #fff; cursor: pointer;
+          font: inherit; font-weight: 600; font-size: 17px; }
+  .send:hover { background: #A2561F; }
+  .note { font-size: 13px; color: var(--grey); margin-top: 10px; text-align: center; }
+
+
+  /* Shared section bits */
+  section.block { padding: 88px 0; }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 40px; }
+  .head h2, .about h2, .final h2 { font-family: "Fraunces", serif; font-weight: 600; font-size: 44px; line-height: 1.08; letter-spacing: -.8px; color: var(--green); }
+  .head h2 em, .about h2 em, .final h2 em { font-style: italic; font-weight: 500; color: var(--copper); }
+  .head p { max-width: 380px; color: var(--grey); }
+
+  /* Services as a price list */
+  .services { background: #fff; border-top: 1px solid var(--rule); }
+  .svc { display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; border-top: 2px solid var(--green); }
+  .svc div { display: grid; grid-template-columns: 1fr auto; gap: 4px 24px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
+  .svc h3 { font-family: "Fraunces", serif; font-weight: 600; font-size: 22px; color: var(--green); }
+  .svc .from { font-size: 14px; color: var(--grey); text-align: right; white-space: nowrap; }
+  .svc .from b { display: block; font-family: "Fraunces", serif; font-weight: 600; font-size: 20px; color: var(--copper); }
+  .svc p { grid-column: 1 / -1; color: var(--grey); font-size: 16px; max-width: 460px; }
+  .svc-note { margin-top: 18px; font-size: 14px; color: var(--grey); }
+
+  /* How it works */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; counter-reset: s; }
+  .steps div { padding: 0 36px 0 0; }
+  .steps div + div { padding-left: 36px; border-left: 1px solid var(--rule); }
+  .steps b { display: block; font-family: "Fraunces", serif; font-style: italic; font-weight: 500; font-size: 56px; line-height: 1; color: var(--copper-lt); margin-bottom: 10px; }
+  .steps h3 { font-family: "Fraunces", serif; font-weight: 600; font-size: 23px; color: var(--green); margin-bottom: 6px; }
+  .steps p { color: var(--grey); }
+
+  /* Reviews */
+  .reviews { background: #F4EDE2; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .rating { font-size: 15px; color: var(--grey); }
+  .rating b { color: var(--green); font-family: "Fraunces", serif; font-size: 26px; font-weight: 600; margin-right: 6px; }
+  .rating i { font-style: normal; color: var(--copper); letter-spacing: 2px; }
+  .rv { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 24px; }
+  .rv figure { background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+  .rv blockquote { font-size: 16px; color: #3D4642; }
+  .rv figure:first-child blockquote { font-family: "Fraunces", serif; font-style: italic; font-size: 24px; line-height: 1.35; color: var(--green); }
+  .rv figcaption { font-size: 14px; color: var(--grey); border-top: 1px solid var(--rule); padding-top: 14px; }
+  .rv figcaption b { color: var(--ink); font-weight: 600; }
+  .sample { font-size: 13px; color: var(--grey); margin-top: 18px; }
+
+  /* Areas */
+  .areas .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: start; }
+  .areas ul { list-style: none; columns: 3; column-gap: 28px; border-top: 2px solid var(--green); padding-top: 18px; }
+  .areas li { padding: 7px 0; border-bottom: 1px dashed var(--rule); break-inside: avoid; color: var(--ink); }
+  .areas .ask { margin-top: 18px; color: var(--grey); }
+  .areas .ask a { color: var(--green); font-weight: 600; border-bottom: 1.5px solid var(--copper); }
+
+  /* About */
+  .about { background: var(--green); color: #D8E3DE; }
+  .about .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: center; }
+  .photo { aspect-ratio: 4 / 5; border-radius: 6px; background: linear-gradient(160deg, #2C5246, #193029); border: 1px solid #3A5F53;
+           display: grid; place-items: center; text-align: center; color: #8FB0A4; font-size: 14px; padding: 24px; }
+  .photo b { display: block; font-family: "Fraunces", serif; font-size: 64px; color: var(--copper-lt); line-height: 1; margin-bottom: 10px; }
+  .about h2 { color: #fff; margin-bottom: 18px; }
+  .about h2 em { color: var(--copper-lt); }
+  .about p + p { margin-top: 14px; }
+  .creds { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .creds span { border: 1px solid #4A6F62; border-radius: 999px; padding: 6px 14px; font-size: 14px; color: #fff; }
+
+  /* FAQ */
+  .faq .wrap { max-width: 860px; }
+  .faq details { border-bottom: 1px solid var(--rule); }
+  .faq details:first-of-type { border-top: 2px solid var(--green); }
+  .faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 20px; padding: 20px 0;
+                 font-family: "Fraunces", serif; font-weight: 600; font-size: 21px; color: var(--green); }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; color: var(--copper); font-size: 28px; line-height: 1; transition: transform .2s; }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq details p { padding: 0 0 22px; color: var(--grey); max-width: 700px; }
+
+  /* Final call */
+  .final { background: #F4EDE2; border-top: 1px solid var(--rule); text-align: center; padding: 80px 0; }
+  .final p { color: var(--grey); margin: 12px auto 28px; max-width: 520px; }
+  .final .call { font-size: 18px; }
+
+  /* Footer */
+  footer { background: var(--ink); color: #A8B1AC; font-size: 15px; padding: 48px 0 32px; }
+  footer .cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; }
+  footer b.n { display: block; font-family: "Fraunces", serif; font-weight: 600; font-size: 24px; color: #fff; margin-bottom: 8px; }
+  footer h4 { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--copper-lt); margin-bottom: 10px; font-weight: 600; }
+  footer a:hover { color: #fff; }
+  footer .base { margin-top: 36px; padding-top: 20px; border-top: 1px solid #333B37; font-size: 13px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+
+  .callbar { display: none; }
+
+  @media (max-width: 960px) {
+    nav { display: none; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 40px; }
+    h1 { font-size: 50px; }
+    .head { flex-direction: column; align-items: start; gap: 12px; }
+    .svc { grid-template-columns: 1fr; }
+    .rv { grid-template-columns: 1fr; }
+    .areas .wrap, .about .wrap { grid-template-columns: 1fr; gap: 36px; }
+    .photo { aspect-ratio: 16 / 10; }
+    footer .cols { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .wrap { padding: 0 18px; }
+    header .wrap { height: 68px; }
+    .badge { width: 40px; height: 40px; font-size: 16px; }
+    .brand b { font-size: 20px; }
+    .hcall small { display: none; }
+    .hcall b { font-size: 17px; white-space: nowrap; }
+    .brand > span > span { display: none; }
+    .hero { padding: 36px 0 40px; }
+    h1 { font-size: 40px; letter-spacing: -.8px; }
+    .intro { font-size: 17px; }
+    .call { width: 100%; justify-content: center; }
+    .facts { grid-template-columns: repeat(3, 1fr); }
+    .facts div { padding-right: 10px; margin-right: 10px; }
+    .facts b { font-size: 22px; }
+    .facts span { font-size: 12.5px; }
+    section.block { padding: 60px 0; }
+    .head h2, .about h2, .final h2 { font-size: 32px; }
+    .svc h3 { font-size: 19px; }
+    .steps { grid-template-columns: 1fr; gap: 28px; }
+    .steps div, .steps div + div { padding: 0; border-left: 0; }
+    .steps div + div { border-top: 1px solid var(--rule); padding-top: 24px; }
+    .steps b { font-size: 44px; }
+    .rv figure:first-child blockquote { font-size: 20px; }
+    .areas ul { columns: 2; }
+    .faq summary { font-size: 18px; }
+    .final { padding: 60px 0; }
+    .final .call { width: 100%; justify-content: center; }
+    footer { padding-bottom: 100px; }
+    footer .cols { grid-template-columns: 1fr; gap: 26px; }
+    .callbar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+               padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--cream); border-top: 1px solid var(--rule); }
+    .callbar a { display: flex; align-items: center; justify-content: center; height: 50px; border-radius: 999px; font-weight: 600; font-size: 16px; }
+    .callbar .c { background: var(--green); color: #fff; }
+    .callbar .q { background: var(--copper); color: #fff; }
+  }
+</style>
+</head>
+<body>
+<div style="background:#1E2421;color:#E9B48C;font-size:13px;text-align:center;padding:7px 12px">Preview design made for Toppower. Not the official website yet.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <span class="badge">TP</span>
+      <span><b>Toppower</b><span>Plumbing &amp; Appliances &middot; Golders Green</span></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Quote</a>
+    </nav>
+    <a class="hcall" href="#quote"><small>Same-day replies</small><b>Call Javid</b></a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">30+ years &middot; Golders Green</div>
+      <h1>Washer or tap?<br><em>Javid fixes it.</em></h1>
+      <p class="intro">Washing machine, dishwasher, fridge freezer, oven and hob repairs, plus plumbing, electrical and handyman jobs around Golders Green. More than 30 years of technical experience, from one local tradesman.</p>
+      <div class="actions">
+        <a class="call" href="#quote">Call <b>Javid</b></a>
+        <a class="alt" href="#quote">Ask for a quote</a>
+      </div>
+      <div class="facts">
+        <div><b>4.9</b><span>out of 5 on MyBuilder</span></div>
+        <div><b>146</b><span>customer reviews</span></div>
+        <div><b>30+ yrs</b><span>experience</span></div>
+      </div>
+    </div>
+
+    <div class="panel" id="quote">
+      <div class="owner">
+        <div class="face" title="Javid's photo goes here">J</div>
+        <p><b>Javid</b>, Toppower. I take local jobs within about 7 miles of Golders Green, and I reply the same day.</p>
+      </div>
+      <form onsubmit="event.preventDefault(); this.querySelector('.note').textContent='Thanks, Javid will be in touch.';">
+        <h2>Ask for a quote</h2>
+        <div class="row">
+          <div><label for="n">Name</label><input id="n" autocomplete="name"></div>
+          <div><label for="pc">Postcode</label><input id="pc" autocomplete="postal-code" placeholder="NW11"></div>
+        </div>
+        <label for="p">Phone</label>
+        <input id="p" type="tel" autocomplete="tel">
+        <label for="j">What do you need?</label>
+        <select id="j">
+          <option>Washing machine or dishwasher</option>
+          <option>Fridge freezer, oven or hob</option>
+          <option>Plumbing job</option>
+          <option>Electrical job</option>
+          <option>Handyman job</option>
+          <option>Something else</option>
+        </select>
+        <button class="send" type="submit">Send my request</button>
+        <p class="note">Your number is only used to call you about this job.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="block services" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>What I <em>fix</em></h2>
+      <p>Appliances, plumbing, electrics and handyman jobs, all from one experienced local tradesman.</p>
+    </div>
+    <div class="svc">
+      <div><h3>Washing machines</h3><span class="from">replies<b>Same day</b></span><p>Repair, service and installation of washing machines, and dryers installed.</p></div>
+      <div><h3>Dishwashers</h3><span class="from">MyBuilder<b>Verified</b></span><p>Dishwasher repairs, servicing and installation.</p></div>
+      <div><h3>Fridge freezers, ovens &amp; hobs</h3><span class="from">experience<b>30+ yrs</b></span><p>Repair, service and installation of fridge freezers, ovens and hobs.</p></div>
+      <div><h3>Plumbing</h3><span class="from">offers<b>Warranty</b></span><p>Plumbing jobs, from toilets and sinks to drainage in a wet room.</p></div>
+      <div><h3>Electrician jobs</h3><span class="from">replies<b>Same day</b></span><p>Electrical jobs around the home.</p></div>
+      <div><h3>Handyman jobs</h3><span class="from">MyBuilder<b>Verified</b></span><p>Handyman jobs around the home.</p></div>
+    </div>
+    <p class="svc-note">Local jobs only, within about 7 miles of Golders Green.</p>
+  </div>
+</section>
+
+<section class="block how">
+  <div class="wrap">
+    <div class="head">
+      <h2>How it <em>works</em></h2>
+      <p>One experienced tradesman, from first message to finished job.</p>
+    </div>
+    <div class="steps">
+      <div><b>1</b><h3>Send a message</h3><p>Tell me what's broken. I reply the same day, though it may be late if I'm working.</p></div>
+      <div><b>2</b><h3>Agree a time</h3><p>We arrange when I'll come to you. I only take local jobs, so I'm close by.</p></div>
+      <div><b>3</b><h3>Fixed, with warranty</h3><p>I do the job, and I offer a warranty on my work.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block reviews" id="reviews">
+  <div class="wrap">
+    <div class="head">
+      <h2>What <em>customers</em> say</h2>
+      <p class="rating"><b>4.9</b>/5 from 146 MyBuilder reviews</p>
+    </div>
+    <div class="rv">
+      <figure><blockquote>"Javid is a pleasant, hardworking, experienced and knowledgeable tradesman who arrived on time"</blockquote><figcaption><b>Two toilets &amp; two sinks</b>, Willesden</figcaption></figure>
+      <figure><blockquote>"Javid was great. Good communications, arrived as planned (even advised on and picked up a part), then did exactly what was needed."</blockquote><figcaption><b>Ginny</b>, stacked dryer installation, Muswell Hill</figcaption></figure>
+      <figure><blockquote>"Really happy with the work. I needed the drainage system changed in my wet room and he did a great job."</blockquote><figcaption><b>Robert</b>, Swiss Cottage</figcaption></figure>
+    </div>
+    <p class="sample">Reviews from Toppower on MyBuilder.</p>
+  </div>
+</section>
+
+<section class="block areas" id="areas">
+  <div class="wrap">
+    <div class="head" style="display:block">
+      <h2>Areas I've <em>worked in</em></h2>
+      <p style="margin-top:14px">Based in Golders Green, taking local jobs within about 7 miles. These are areas I've worked in.</p>
+    </div>
+    <div>
+      <ul>
+        <li>Swiss Cottage</li><li>Kilburn</li><li>Maida Hill</li><li>Willesden</li><li>West Hendon</li><li>North Finchley</li><li>Muswell Hill</li><li>Camden Town</li><li>Holloway</li>
+      </ul>
+      <p class="ask">Not on the list? <a href="#quote">Just ask.</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="block about">
+  <div class="wrap">
+    <div class="photo"><div><b>J</b>Javid's photo goes here</div></div>
+    <div>
+      <h2>Hi, I'm <em>Javid.</em></h2>
+      <p>I run Toppower from Golders Green. I've got more than 30 years of technical experience in the repair, service and installation of washing machines, dishwashers, fridge freezers, ovens and hobs, along with plumbing, heating, electrician and handyman jobs.</p>
+      <p>I keep to local jobs, within about 7 miles of Golders Green. I reply the same day, though it may be late if I'm out working.</p>
+      <div class="creds"><span>Verified by MyBuilder</span><span>4.9/5 on MyBuilder</span><span>Warranty offered</span><span>30+ years' experience</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block faq">
+  <div class="wrap">
+    <div class="head"><h2>Good <em>questions</em></h2></div>
+    <details open><summary>Do you fix appliances as well as plumbing?</summary><p>Yes. I repair, service and install washing machines, dishwashers, fridge freezers, ovens and hobs, and I also do plumbing, electrician and handyman jobs.</p></details>
+    <details><summary>How quickly will you reply?</summary><p>The same day. It may be late in the day if I'm working on another job.</p></details>
+    <details><summary>Which areas do you cover?</summary><p>Local jobs only, within about 7 miles of Golders Green. Past jobs include Swiss Cottage, Kilburn, Willesden, Muswell Hill and Camden Town.</p></details>
+    <details><summary>Do you offer a warranty?</summary><p>Yes. My MyBuilder profile shows I offer a warranty.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Something broken <em>at&nbsp;home?</em></h2>
+    <p>Send me a message and I'll reply the same day.</p>
+    <a class="call" href="#quote">Call <b>Javid</b></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><b class="n">Toppower</b>Plumbing, appliance repairs and handyman jobs in Golders Green.<br>Run by Javid.</div>
+      <div><h4>Contact</h4>Phone and email go here</div>
+      <div><h4>Good to know</h4>Replies the same day<br>Local jobs within about 7 miles</div>
+    </div>
+    <div class="base"><span>&copy; 2026 Toppower</span><span>Preview design, not yet live</span></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="c" href="#quote">Call Javid</a>
+  <a class="q" href="#quote">Get a quote</a>
+</div>
+
+</body>
+</html>
